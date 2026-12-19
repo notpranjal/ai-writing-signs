@@ -29,7 +29,7 @@ It works in two modes:
 **Claude Code:**
 
 ```bash
-git clone https://github.com/<your-username>/ai-writing-signs.git
+git clone https://github.com/notpranjal/ai-writing-signs.git
 cp -r ai-writing-signs/ai-writing-signs ~/.claude/skills/
 ```
 
